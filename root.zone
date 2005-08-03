@@ -1,11 +1,11 @@
-;File start: 0
+;File start: 96799
 ; The use of the Data contained in Verisign Inc.' aggregated
 ; .com, and .net top-level domain zone files (including the checksum
 ; files) is subject to the restrictions described in the access Agreement
 ; with Verisign Inc.
 
 . IN	SOA	A.ROOT-SERVERS.NET. NSTLD.VERISIGN-GRS.COM. (
-				  2005080300 ;serial
+				  2005080301 ;serial
 				  1800 ;refresh every 30 min
 				  900 ;retry every 15 min
 				  604800 ;expire after a week
@@ -1816,7 +1816,6 @@ NS-IS.RIPE.NET. A 193.0.12.102
 NAMESERVER.CNR.IT. A 194.119.192.34
 DNS.NIC.IT. A 193.205.245.5
 DNS.NIC.IT. AAAA 2001:760:4000:1F5:0:0:0:5
-DNS2.IT.NET. A 151.1.2.1
 AUTH2.DNS.COGENTCO.COM. A 66.28.0.30
 IT2.MIX-IT.NET. A 217.29.76.4
 NSIT.GARR.NET. A 193.206.141.46
@@ -2168,6 +2167,7 @@ NS2.UZ. A 81.95.224.158
 NS3.UZ. A 195.158.1.22
 NS4.UZ. A 62.40.9.242
 NS5.UZ. A 217.12.81.129
+DNS2.IT.NET. A 151.1.2.1
 DXMON.CERN.CH. A 192.65.185.10
 MICHAEL.VATICAN.VA. A 212.77.0.2
 JOHN.VATICAN.VA. A 212.77.0.110
@@ -2268,5 +2268,5 @@ A.GTLD.PRO. A 192.149.62.10
 B.GTLD.PRO. A 192.149.63.10
 C.GTLD.PRO. A 192.149.64.10
 VRSN-END-OF-ZONE-MARKER-DUMMY-RECORD.ROOT. IN TXT "plenus"
-;File end: -0
-;End of file: 2005080300
+;File end: -96799
+;End of file: 2005080301
