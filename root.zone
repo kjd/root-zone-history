@@ -1,11 +1,11 @@
-;File start: 83349
+;File start: 0
 ; The use of the Data contained in Verisign Inc.' aggregated
 ; .com, and .net top-level domain zone files (including the checksum
 ; files) is subject to the restrictions described in the access Agreement
 ; with Verisign Inc.
 
 . IN	SOA	A.ROOT-SERVERS.NET. NSTLD.VERISIGN-GRS.COM. (
-				  2005081201 ;serial
+				  2005081300 ;serial
 				  1800 ;refresh every 30 min
 				  900 ;retry every 15 min
 				  604800 ;expire after a week
@@ -53,10 +53,10 @@ BY. NS NS1.OPEN.BY.
 BY. NS NS.RU.NET.
 BY. NS NS-BY.RIPE.NET.
 ST. NS AUTH61.NS.UU.NET.
-ST. NS MUNNARI.OZ.AU.
 ST. NS SUNIC.SUNET.SE.
 ST. NS NS1.BAHNHOF.NET.
 ST. NS NS2.BAHNHOF.NET.
+ST. NS AUNIC.AUNIC.NET.
 AC. NS NS2.UUCP.NE.JP.
 AC. NS NS3.ICB.CO.UK.
 AC. NS NS2.JP.IO.
@@ -2279,5 +2279,5 @@ A.GTLD.PRO. A 192.149.62.10
 B.GTLD.PRO. A 192.149.63.10
 C.GTLD.PRO. A 192.149.64.10
 VRSN-END-OF-ZONE-MARKER-DUMMY-RECORD.ROOT. IN TXT "plenus"
-;File end: -83349
-;End of file: 2005081201
+;File end: -0
+;End of file: 2005081300
