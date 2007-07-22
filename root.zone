@@ -1,11 +1,11 @@
-;File start: 32047
+;File start: 0
 ; The use of the Data contained in Verisign Inc.'s aggregated
 ; .com, and .net top-level domain zone files (including the checksum
 ; files) is subject to the restrictions described in the access Agreement
 ; with Verisign Inc.
 
 . IN    SOA     A.ROOT-SERVERS.NET. NSTLD.VERISIGN-GRS.COM. (
-				  2007072101 ;serial
+				  2007072201 ;serial
 				  1800 ;refresh every 30 min
 				  900 ;retry every 15 min
 				  604800 ;expire after a week
@@ -2547,5 +2547,5 @@ LS-NS.ANYCAST.PCH.NET. A 204.61.216.28
 NL1.DNSNODE.NET. A 194.146.106.42
 SAH2.YE. A 195.94.0.35
 VRSN-END-OF-ZONE-MARKER-DUMMY-RECORD.ROOT. TXT plenus
-;File end: -32047
-;End of file: 2007072101
+;File end: -0
+;End of file: 2007072201
