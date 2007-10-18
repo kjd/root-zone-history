@@ -1,11 +1,11 @@
-;File start: 93872
+;File start: 0
 ; The use of the Data contained in Verisign Inc.'s aggregated
 ; .com, and .net top-level domain zone files (including the checksum
 ; files) is subject to the restrictions described in the access Agreement
 ; with Verisign Inc.
 
 . IN    SOA     A.ROOT-SERVERS.NET. NSTLD.VERISIGN-GRS.COM. (
-				  2007101701 ;serial
+				  2007101800 ;serial
 				  1800 ;refresh every 30 min
 				  900 ;retry every 15 min
 				  604800 ;expire after a week
@@ -2636,5 +2636,5 @@ NS3.REGISTRY.PW. A 67.15.47.36
 NS4.REGISTRY.PW. A 75.125.56.249
 NS4.REGISTRY.PW. A 75.125.56.33
 VRSN-END-OF-ZONE-MARKER-DUMMY-RECORD.ROOT. TXT plenus
-;File end: -93872
-;End of file: 2007101701
+;File end: -0
+;End of file: 2007101800
