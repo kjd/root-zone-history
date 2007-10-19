@@ -5,7 +5,7 @@
 ; with Verisign Inc.
 
 . IN    SOA     A.ROOT-SERVERS.NET. NSTLD.VERISIGN-GRS.COM. (
-				  2007101800 ;serial
+				  2007101900 ;serial
 				  1800 ;refresh every 30 min
 				  900 ;retry every 15 min
 				  604800 ;expire after a week
@@ -2637,4 +2637,4 @@ NS4.REGISTRY.PW. A 75.125.56.249
 NS4.REGISTRY.PW. A 75.125.56.33
 VRSN-END-OF-ZONE-MARKER-DUMMY-RECORD.ROOT. TXT plenus
 ;File end: -0
-;End of file: 2007101800
+;End of file: 2007101900
