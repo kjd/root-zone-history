@@ -5,7 +5,7 @@
 ; with Verisign Inc.
 
 . IN    SOA     A.ROOT-SERVERS.NET. NSTLD.VERISIGN-GRS.COM. (
-				  2007102201 ;serial
+				  2007102301 ;serial
 				  1800 ;refresh every 30 min
 				  900 ;retry every 15 min
 				  604800 ;expire after a week
@@ -2652,4 +2652,4 @@ E9.LC.AFILIAS-NST.INFO. A 192.100.59.248
 F9.LC.AFILIAS-NST.ORG. A 198.133.199.248
 VRSN-END-OF-ZONE-MARKER-DUMMY-RECORD.ROOT. TXT plenus
 ;File end: -0
-;End of file: 2007102201
+;End of file: 2007102301
