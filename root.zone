@@ -1,5 +1,5 @@
-.			86400	IN	SOA	a.root-servers.net. nstld.verisign-grs.com. 2013082200 1800 900 604800 86400
-.			86400	IN	RRSIG	SOA 8 0 86400 20130829000000 20130821230000 49656 . QBvaxIowKQKvek8xEHlNFPKz4NUxPWemTmgPB5GjoLZr1ZVav7Hawyk252hHmiftG4BgPYLVyR2HoyV2lBZG8jeCzzppMFjIGF8qAogmlk0aHRCGgEms5dq6oxpOdK2d24R/f3KstT8pauAqlPwmzbkbA88dZ9eWaAowMGhTy/k=
+.			86400	IN	SOA	a.root-servers.net. nstld.verisign-grs.com. 2013082201 1800 900 604800 86400
+.			86400	IN	RRSIG	SOA 8 0 86400 20130829000000 20130821230000 49656 . ZJ84FWqZrIyD6Nkry90+Hzuqwu2K8Fj2GlbeZphFxsLXsozcqn8rcSr/IFa7JMpqR/mp4iofkVL1uSc6bRG9g0h4AUjWhLtdjsVOv14v6t+d5tFYd+yqsGyEGnOvZpIU6zEgVcNKLlIFYAPMLLN0PXnzW9I/FOIKRrw6rwaEynI=
 .			518400	IN	NS	a.root-servers.net.
 .			518400	IN	NS	b.root-servers.net.
 .			518400	IN	NS	c.root-servers.net.
